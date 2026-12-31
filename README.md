@@ -11,11 +11,21 @@ npm install
 npm run dev
 ```
 
-`npm run build` checks the types and builds the app. The same command runs on every pull request.
+`npm test` checks the streak and review rules, and `npm run build` checks the types and builds the app. Both run on every pull request.
+
+While developing, the How it works page has buttons that skip ahead a few days, so you can try recalls without waiting.
+
+## Find your way around
+
+- `src/content`: the puzzles, relics and lessons
+- `src/game`: the rules (streaks, reviews, rewards) and the saved progress
+- `src/views`: one file per screen
+- `src/sims.tsx`: the hands-on steps in the lessons
+- `src/art.ts`: the relic and creature drawings
 
 ## Decisions
 
-Only the app foundation exists so far. The rest is the agreed plan.
+The game and lessons work today, with progress saved in the browser. Accounts, storage and hosting are the agreed plan.
 
 | Decision | Choice | Why |
 | --- | --- | --- |
